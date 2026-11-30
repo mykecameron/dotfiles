@@ -62,6 +62,7 @@
   "terminal": {
     "cmd-f": "terminal.search",
     "cmd-k": "send:\u000c",
+    "cmd-shift-k": "send:print \"\\e[H\\e[2J\\e[3J\"\r",
     "cmd-a": "terminal.select_all",
     "cmd-c": "terminal.copy",
     "cmd-v": "terminal.paste",
