@@ -15,7 +15,7 @@ To bootstrap a system with these dotfiles run:
 ```
 
 `bin/bootstrap` is safe to re-run: it sources `bashrc` from `~/.bashrc`, symlinks
-`ghostty/config`, the hooks in `claude/hooks`, `claude/skills`, `bin/pr-status`, and
+`ghostty/config`, `herdr/keys.json`, the hooks in `claude/hooks`, `claude/skills`, `bin/pr-status`, and
 `tool-versions` into place (moving anything already there to `.bak`), and merges
 each `claude/settings.*.json` fragment into `~/.claude/settings.json`. Merging only
 adds keys, so deleting a fragment later does not remove what it already merged.

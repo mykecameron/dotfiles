@@ -37,6 +37,7 @@ link() {
 }
 
 link ghostty/config ~/.config/ghostty/config
+link herdr/keys.json ~/.config/herdr-app/keys.json
 link claude/hooks/notify.sh ~/.claude/hooks/notify.sh
 link claude/hooks/caveman-subagent.sh ~/.claude/hooks/caveman-subagent.sh
 link claude/skills ~/.claude/skills
